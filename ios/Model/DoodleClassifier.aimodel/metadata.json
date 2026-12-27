@@ -1,0 +1,8 @@
+{
+  "producer" : "coreai-core 1.0.0",
+  "assetVersion" : "2.0",
+  "license" : "Training data: Quick, Draw! by Google, CC BY 4.0",
+  "author" : "doodle-coreai demo",
+  "description" : "Classifies a 28x28 grayscale doodle (ink = 1, paper = 0) into 20 categories: apple, banana, bicycle, book, car, cat, clock, cloud, cup, envelope, eye, fish, flower, house, key, lightning, star, sun, tree, umbrella.",
+  "creationDate" : "20261227T174749Z"
+}

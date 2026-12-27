@@ -1,0 +1,66 @@
+# Source of truth for Doodle.xcodeproj. Regenerate with: cd ios && xcodegen
+name: Doodle
+options:
+  deploymentTarget:
+    iOS: "27.0"
+    macOS: "27.0"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Doodle:
+    type: application
+    platform: auto
+    supportedDestinations: [iOS, macOS]
+    sources:
+      - App
+      - DoodleKit
+      - path: Model/labels.json
+        buildPhase: resources
+      # Copied as is and specialized on first launch. See "Compiling at build time" in the README.
+      - path: Model/DoodleClassifier.aimodel
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        # The iOS Simulator SDK does not contain CoreAI.framework.
+        SUPPORTED_PLATFORMS: iphoneos macosx
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.doodle
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        TARGETED_DEVICE_FAMILY: "1"
+        "CODE_SIGN_IDENTITY[sdk=macosx*]": "-"
+  # Runs natively on the Mac, on the same DoodleKit sources as the app.
+  DoodleTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - DoodleKit
+      - path: Tests
+        excludes: ["*.json"]
+      - path: Tests/fixtures.json
+        buildPhase: resources
+      - path: Model/labels.json
+        buildPhase: resources
+      - path: Model/DoodleClassifier.aimodel
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.doodle.tests
+        CODE_SIGN_IDENTITY: "-"
+schemes:
+  Doodle:
+    build:
+      targets:
+        Doodle: all
+  DoodleTests:
+    build:
+      targets:
+        DoodleTests: [test]
+    test:
+      targets: [DoodleTests]

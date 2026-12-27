@@ -1,0 +1,451 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2B3C7CE80E514B3FD60A045E /* DoodleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E783FB674F4430076B703D6 /* DoodleTests.swift */; };
+		385F5A2A8C802D527549A7CA /* DoodleRasterizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0696A2B9F6CAED63CB7D6EB0 /* DoodleRasterizer.swift */; };
+		5EC88CD15915E42948ACECDA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6287D1802689E6493325B7F /* ContentView.swift */; };
+		6ADD76908D5186A380CC191F /* DoodleClassifier.aimodel in Resources */ = {isa = PBXBuildFile; fileRef = BFCB68052DAE2BBAF24FC9E7 /* DoodleClassifier.aimodel */; };
+		94EFD818B3A47A3D8D113ACB /* DoodleClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43D3B4219E5E12A2FC96AF91 /* DoodleClassifier.swift */; };
+		B991F03AE1B9E7653E6B24A6 /* labels.json in Resources */ = {isa = PBXBuildFile; fileRef = C6A2C94444A6434ADF072C33 /* labels.json */; };
+		BCBEF3F1A985B3E73AE3B58A /* DoodleClassifier.aimodel in Resources */ = {isa = PBXBuildFile; fileRef = BFCB68052DAE2BBAF24FC9E7 /* DoodleClassifier.aimodel */; };
+		C8121AA30771971F71D1B1F8 /* labels.json in Resources */ = {isa = PBXBuildFile; fileRef = C6A2C94444A6434ADF072C33 /* labels.json */; };
+		CE1902F690FA9DD83D442E2A /* DoodleClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43D3B4219E5E12A2FC96AF91 /* DoodleClassifier.swift */; };
+		D07F69091F56FAA89E815625 /* DoodleModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E433CF5D30E4F76BFAD4CF78 /* DoodleModel.swift */; };
+		EDAB8BA3C600A8948EFEBB61 /* DoodleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C316B887614EB9E897E985E0 /* DoodleApp.swift */; };
+		F7E457FC99FE5B92FAD53CA0 /* fixtures.json in Resources */ = {isa = PBXBuildFile; fileRef = 4D3449B8A34925B881D62DAC /* fixtures.json */; };
+		FD4A1A5F6FE8466FA7BD04F1 /* DoodleRasterizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0696A2B9F6CAED63CB7D6EB0 /* DoodleRasterizer.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0696A2B9F6CAED63CB7D6EB0 /* DoodleRasterizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoodleRasterizer.swift; sourceTree = "<group>"; };
+		0E783FB674F4430076B703D6 /* DoodleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoodleTests.swift; sourceTree = "<group>"; };
+		432AE4B3E8EF3FC1E56BC6EF /* Doodle.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Doodle.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		43D3B4219E5E12A2FC96AF91 /* DoodleClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoodleClassifier.swift; sourceTree = "<group>"; };
+		4D3449B8A34925B881D62DAC /* fixtures.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fixtures.json; sourceTree = "<group>"; };
+		BFCB68052DAE2BBAF24FC9E7 /* DoodleClassifier.aimodel */ = {isa = PBXFileReference; lastKnownFileType = folder; name = DoodleClassifier.aimodel; path = Model/DoodleClassifier.aimodel; sourceTree = SOURCE_ROOT; };
+		C316B887614EB9E897E985E0 /* DoodleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoodleApp.swift; sourceTree = "<group>"; };
+		C6A2C94444A6434ADF072C33 /* labels.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = labels.json; sourceTree = "<group>"; };
+		E433CF5D30E4F76BFAD4CF78 /* DoodleModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoodleModel.swift; sourceTree = "<group>"; };
+		F53E55A4483CE737F1A9C332 /* DoodleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DoodleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6287D1802689E6493325B7F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		7EB55075371109F78865F3B7 = {
+			isa = PBXGroup;
+			children = (
+				BFCB68052DAE2BBAF24FC9E7 /* DoodleClassifier.aimodel */,
+				FC6CB36179E89952FDC9C6A7 /* App */,
+				ACE390F879DCB0679F3850F7 /* DoodleKit */,
+				9EEA223393A0317E003BD7E1 /* Model */,
+				FBCEF478ADF5C291C4092901 /* Tests */,
+				A1E4E7F627CF4F88827F4879 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9EEA223393A0317E003BD7E1 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				C6A2C94444A6434ADF072C33 /* labels.json */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		A1E4E7F627CF4F88827F4879 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				432AE4B3E8EF3FC1E56BC6EF /* Doodle.app */,
+				F53E55A4483CE737F1A9C332 /* DoodleTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ACE390F879DCB0679F3850F7 /* DoodleKit */ = {
+			isa = PBXGroup;
+			children = (
+				43D3B4219E5E12A2FC96AF91 /* DoodleClassifier.swift */,
+				0696A2B9F6CAED63CB7D6EB0 /* DoodleRasterizer.swift */,
+			);
+			path = DoodleKit;
+			sourceTree = "<group>";
+		};
+		FBCEF478ADF5C291C4092901 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				0E783FB674F4430076B703D6 /* DoodleTests.swift */,
+				4D3449B8A34925B881D62DAC /* fixtures.json */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		FC6CB36179E89952FDC9C6A7 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F6287D1802689E6493325B7F /* ContentView.swift */,
+				C316B887614EB9E897E985E0 /* DoodleApp.swift */,
+				E433CF5D30E4F76BFAD4CF78 /* DoodleModel.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6E7F3B5745E1B063924E3D29 /* DoodleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 911BE593C309F61BF4588FDF /* Build configuration list for PBXNativeTarget "DoodleTests" */;
+			buildPhases = (
+				95BF6E67BA7DD23528A58E10 /* Sources */,
+				231C25129EFD6D2221FFE91C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DoodleTests;
+			packageProductDependencies = (
+			);
+			productName = DoodleTests;
+			productReference = F53E55A4483CE737F1A9C332 /* DoodleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A5EE113D012F1C66189B9B48 /* Doodle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FCD97B942E9BE8DC1E6B2C07 /* Build configuration list for PBXNativeTarget "Doodle" */;
+			buildPhases = (
+				F180FD13E52C52050EA4FB5A /* Sources */,
+				F3BBFCFBE0EF7E62BE9FCA9F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Doodle;
+			packageProductDependencies = (
+			);
+			productName = Doodle;
+			productReference = 432AE4B3E8EF3FC1E56BC6EF /* Doodle.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7D0E30369B1B861805B2AB82 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 71E57814695D73BE78E795C6 /* Build configuration list for PBXProject "Doodle" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7EB55075371109F78865F3B7;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A1E4E7F627CF4F88827F4879 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A5EE113D012F1C66189B9B48 /* Doodle */,
+				6E7F3B5745E1B063924E3D29 /* DoodleTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		231C25129EFD6D2221FFE91C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6ADD76908D5186A380CC191F /* DoodleClassifier.aimodel in Resources */,
+				F7E457FC99FE5B92FAD53CA0 /* fixtures.json in Resources */,
+				B991F03AE1B9E7653E6B24A6 /* labels.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F3BBFCFBE0EF7E62BE9FCA9F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCBEF3F1A985B3E73AE3B58A /* DoodleClassifier.aimodel in Resources */,
+				C8121AA30771971F71D1B1F8 /* labels.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		95BF6E67BA7DD23528A58E10 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE1902F690FA9DD83D442E2A /* DoodleClassifier.swift in Sources */,
+				FD4A1A5F6FE8466FA7BD04F1 /* DoodleRasterizer.swift in Sources */,
+				2B3C7CE80E514B3FD60A045E /* DoodleTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F180FD13E52C52050EA4FB5A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5EC88CD15915E42948ACECDA /* ContentView.swift in Sources */,
+				EDAB8BA3C600A8948EFEBB61 /* DoodleApp.swift in Sources */,
+				94EFD818B3A47A3D8D113ACB /* DoodleClassifier.swift in Sources */,
+				D07F69091F56FAA89E815625 /* DoodleModel.swift in Sources */,
+				385F5A2A8C802D527549A7CA /* DoodleRasterizer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		56C12A8DE321860DEA7ED96B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		69C791D0DEFB83F309F57B73 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.doodle.tests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		80C9004D438CA2A5F7935C66 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		845776701A6F776DDD4D9B5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.doodle.tests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		D0E977D94A664379F57EF2A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.doodle;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		DCFDC821C63C962D883E2689 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.doodle;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		71E57814695D73BE78E795C6 /* Build configuration list for PBXProject "Doodle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				80C9004D438CA2A5F7935C66 /* Debug */,
+				56C12A8DE321860DEA7ED96B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		911BE593C309F61BF4588FDF /* Build configuration list for PBXNativeTarget "DoodleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				845776701A6F776DDD4D9B5E /* Debug */,
+				69C791D0DEFB83F309F57B73 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FCD97B942E9BE8DC1E6B2C07 /* Build configuration list for PBXNativeTarget "Doodle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCFDC821C63C962D883E2689 /* Debug */,
+				D0E977D94A664379F57EF2A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7D0E30369B1B861805B2AB82 /* Project object */;
+}
