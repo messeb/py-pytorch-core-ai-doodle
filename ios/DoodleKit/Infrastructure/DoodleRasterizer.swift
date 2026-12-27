@@ -1,20 +1,20 @@
 import CoreGraphics
 
-/// Turns finger strokes into the 28x28 image the model was trained on.
+/// Turns a drawing into the image the model was trained on.
 ///
 /// This mirrors how Google rendered the Quick, Draw! bitmaps: scale the drawing to a
 /// 256-unit box, centre it, and draw 16-unit round strokes with padding. If you change
 /// anything here, accuracy drops even though the model itself is fine.
 enum DoodleRasterizer {
-    static let side = 28
-
+    private static let side = ModelContract.imageSize
     private static let box: CGFloat = 256
     private static let lineWidth: CGFloat = 16
     private static let padding: CGFloat = 16 * 2 + lineWidth
 
     /// Returns row-major pixels from the top left, with ink = 1 and paper = 0,
     /// or `nil` if there is nothing to draw.
-    static func rasterize(_ strokes: [[CGPoint]]) -> [Float]? {
+    static func rasterize(_ drawing: Drawing) -> [Float]? {
+        let strokes = drawing.strokes
         let points = strokes.joined()
         guard let first = points.first else { return nil }
         var minX = first.x, maxX = first.x, minY = first.y, maxY = first.y

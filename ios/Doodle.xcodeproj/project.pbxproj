@@ -7,36 +7,88 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		2B3C7CE80E514B3FD60A045E /* DoodleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E783FB674F4430076B703D6 /* DoodleTests.swift */; };
-		385F5A2A8C802D527549A7CA /* DoodleRasterizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0696A2B9F6CAED63CB7D6EB0 /* DoodleRasterizer.swift */; };
-		5EC88CD15915E42948ACECDA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6287D1802689E6493325B7F /* ContentView.swift */; };
+		09A4B0DFB577F7DF3812F3D7 /* ModelContract.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89749953A20B20095F71B281 /* ModelContract.swift */; };
+		18096818A0B3D557D96C563B /* Fixture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0978197B2400A11CB70218B2 /* Fixture.swift */; };
+		1DF9A9986E8AE4B182EB8C0A /* Prediction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849BA23686B89B3B80CCF16E /* Prediction.swift */; };
+		2A94CAA01040A223F1BAC4B1 /* DrawingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D59BE9F8417AB1C061C71921 /* DrawingViewModel.swift */; };
+		3CAC5CD949215F03F2E16FF5 /* DrawingCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BCF0F97875D1E68AB1EC133 /* DrawingCanvas.swift */; };
+		3DA9EDFD5C5EE7294E92C3A2 /* DoodleClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FC3A72BB0C260D7C4949024 /* DoodleClassifier.swift */; };
+		460F3E42A5E603320EACAAA1 /* ModelContract.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89749953A20B20095F71B281 /* ModelContract.swift */; };
+		46622A203BB29764A79028C3 /* Drawing.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60F26D96B199B869138988F /* Drawing.swift */; };
+		56A8BB1271AE8D2839FBD8C5 /* DoodleClassifying.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C7EE0B9DA85BF140AC33CEF /* DoodleClassifying.swift */; };
+		610550AE44041F95D17FC7F1 /* ModelContractTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62D80908436ECC5F0BC0DBD0 /* ModelContractTests.swift */; };
 		6ADD76908D5186A380CC191F /* DoodleClassifier.aimodel in Resources */ = {isa = PBXBuildFile; fileRef = BFCB68052DAE2BBAF24FC9E7 /* DoodleClassifier.aimodel */; };
-		94EFD818B3A47A3D8D113ACB /* DoodleClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43D3B4219E5E12A2FC96AF91 /* DoodleClassifier.swift */; };
+		749E71BD78A04F8552EFC6E1 /* DrawingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D59BE9F8417AB1C061C71921 /* DrawingViewModel.swift */; };
+		8D3C886A713F7CAF3513FE8B /* DrawingViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 093F77F6C9031333645C1D8C /* DrawingViewModelTests.swift */; };
+		90D287C9DEF3AB23805C91E5 /* Drawing.swift in Sources */ = {isa = PBXBuildFile; fileRef = A60F26D96B199B869138988F /* Drawing.swift */; };
+		9BE782906A190F2E04A5992E /* RecognitionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 371651627E444FA63DAD04D3 /* RecognitionTests.swift */; };
+		B69ABC71C790B222A9B01BD4 /* DoodleClassifying.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C7EE0B9DA85BF140AC33CEF /* DoodleClassifying.swift */; };
 		B991F03AE1B9E7653E6B24A6 /* labels.json in Resources */ = {isa = PBXBuildFile; fileRef = C6A2C94444A6434ADF072C33 /* labels.json */; };
 		BCBEF3F1A985B3E73AE3B58A /* DoodleClassifier.aimodel in Resources */ = {isa = PBXBuildFile; fileRef = BFCB68052DAE2BBAF24FC9E7 /* DoodleClassifier.aimodel */; };
 		C8121AA30771971F71D1B1F8 /* labels.json in Resources */ = {isa = PBXBuildFile; fileRef = C6A2C94444A6434ADF072C33 /* labels.json */; };
-		CE1902F690FA9DD83D442E2A /* DoodleClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43D3B4219E5E12A2FC96AF91 /* DoodleClassifier.swift */; };
-		D07F69091F56FAA89E815625 /* DoodleModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E433CF5D30E4F76BFAD4CF78 /* DoodleModel.swift */; };
+		D803E4DC0D42A34E371756C0 /* DrawingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA2BAE6707C093D4EBEFBC1D /* DrawingTests.swift */; };
+		D8E297E684D2416FB7F31A93 /* Prediction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849BA23686B89B3B80CCF16E /* Prediction.swift */; };
+		DB3722116FBCFD6C1BF48781 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28C195C37322C1C72728E84A /* ContentView.swift */; };
+		DFD566FA13FB1DBB7C873B73 /* DoodleClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FC3A72BB0C260D7C4949024 /* DoodleClassifier.swift */; };
+		ED295CCACCA1D97269224FC3 /* ResultRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B871534198914178E167E446 /* ResultRow.swift */; };
 		EDAB8BA3C600A8948EFEBB61 /* DoodleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C316B887614EB9E897E985E0 /* DoodleApp.swift */; };
+		F155CBBC4C452D431C2C7028 /* DoodleRasterizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD19059D1E7ABEFC875C427F /* DoodleRasterizer.swift */; };
+		F7904FC9E4225F254C7D704A /* DoodleRasterizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD19059D1E7ABEFC875C427F /* DoodleRasterizer.swift */; };
 		F7E457FC99FE5B92FAD53CA0 /* fixtures.json in Resources */ = {isa = PBXBuildFile; fileRef = 4D3449B8A34925B881D62DAC /* fixtures.json */; };
-		FD4A1A5F6FE8466FA7BD04F1 /* DoodleRasterizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0696A2B9F6CAED63CB7D6EB0 /* DoodleRasterizer.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		0696A2B9F6CAED63CB7D6EB0 /* DoodleRasterizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoodleRasterizer.swift; sourceTree = "<group>"; };
-		0E783FB674F4430076B703D6 /* DoodleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoodleTests.swift; sourceTree = "<group>"; };
+		093F77F6C9031333645C1D8C /* DrawingViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingViewModelTests.swift; sourceTree = "<group>"; };
+		0978197B2400A11CB70218B2 /* Fixture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fixture.swift; sourceTree = "<group>"; };
+		28C195C37322C1C72728E84A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		371651627E444FA63DAD04D3 /* RecognitionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecognitionTests.swift; sourceTree = "<group>"; };
 		432AE4B3E8EF3FC1E56BC6EF /* Doodle.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Doodle.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		43D3B4219E5E12A2FC96AF91 /* DoodleClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoodleClassifier.swift; sourceTree = "<group>"; };
+		4C7EE0B9DA85BF140AC33CEF /* DoodleClassifying.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoodleClassifying.swift; sourceTree = "<group>"; };
 		4D3449B8A34925B881D62DAC /* fixtures.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = fixtures.json; sourceTree = "<group>"; };
+		5FC3A72BB0C260D7C4949024 /* DoodleClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoodleClassifier.swift; sourceTree = "<group>"; };
+		62D80908436ECC5F0BC0DBD0 /* ModelContractTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelContractTests.swift; sourceTree = "<group>"; };
+		849BA23686B89B3B80CCF16E /* Prediction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Prediction.swift; sourceTree = "<group>"; };
+		89749953A20B20095F71B281 /* ModelContract.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelContract.swift; sourceTree = "<group>"; };
+		8BCF0F97875D1E68AB1EC133 /* DrawingCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingCanvas.swift; sourceTree = "<group>"; };
+		A60F26D96B199B869138988F /* Drawing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Drawing.swift; sourceTree = "<group>"; };
+		AA2BAE6707C093D4EBEFBC1D /* DrawingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingTests.swift; sourceTree = "<group>"; };
+		B871534198914178E167E446 /* ResultRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultRow.swift; sourceTree = "<group>"; };
 		BFCB68052DAE2BBAF24FC9E7 /* DoodleClassifier.aimodel */ = {isa = PBXFileReference; lastKnownFileType = folder; name = DoodleClassifier.aimodel; path = Model/DoodleClassifier.aimodel; sourceTree = SOURCE_ROOT; };
 		C316B887614EB9E897E985E0 /* DoodleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoodleApp.swift; sourceTree = "<group>"; };
 		C6A2C94444A6434ADF072C33 /* labels.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = labels.json; sourceTree = "<group>"; };
-		E433CF5D30E4F76BFAD4CF78 /* DoodleModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoodleModel.swift; sourceTree = "<group>"; };
+		D59BE9F8417AB1C061C71921 /* DrawingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingViewModel.swift; sourceTree = "<group>"; };
 		F53E55A4483CE737F1A9C332 /* DoodleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DoodleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		F6287D1802689E6493325B7F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FD19059D1E7ABEFC875C427F /* DoodleRasterizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoodleRasterizer.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
+		1E6D9CFF0393DFA609EEE9E0 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				4C7EE0B9DA85BF140AC33CEF /* DoodleClassifying.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		33EA8884A661E110416FE84B /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				A60F26D96B199B869138988F /* Drawing.swift */,
+				89749953A20B20095F71B281 /* ModelContract.swift */,
+				849BA23686B89B3B80CCF16E /* Prediction.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		76A27A7AD6E9DF12C8C95190 /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				5FC3A72BB0C260D7C4949024 /* DoodleClassifier.swift */,
+				FD19059D1E7ABEFC875C427F /* DoodleRasterizer.swift */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
 		7EB55075371109F78865F3B7 = {
 			isa = PBXGroup;
 			children = (
@@ -69,17 +121,40 @@
 		ACE390F879DCB0679F3850F7 /* DoodleKit */ = {
 			isa = PBXGroup;
 			children = (
-				43D3B4219E5E12A2FC96AF91 /* DoodleClassifier.swift */,
-				0696A2B9F6CAED63CB7D6EB0 /* DoodleRasterizer.swift */,
+				1E6D9CFF0393DFA609EEE9E0 /* Application */,
+				33EA8884A661E110416FE84B /* Domain */,
+				76A27A7AD6E9DF12C8C95190 /* Infrastructure */,
 			);
 			path = DoodleKit;
+			sourceTree = "<group>";
+		};
+		B15C57ED4FC81A6C1FBB19D7 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				D59BE9F8417AB1C061C71921 /* DrawingViewModel.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		D8961D565AD8042C08CFD494 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				28C195C37322C1C72728E84A /* ContentView.swift */,
+				8BCF0F97875D1E68AB1EC133 /* DrawingCanvas.swift */,
+				B871534198914178E167E446 /* ResultRow.swift */,
+			);
+			path = UI;
 			sourceTree = "<group>";
 		};
 		FBCEF478ADF5C291C4092901 /* Tests */ = {
 			isa = PBXGroup;
 			children = (
-				0E783FB674F4430076B703D6 /* DoodleTests.swift */,
+				AA2BAE6707C093D4EBEFBC1D /* DrawingTests.swift */,
+				093F77F6C9031333645C1D8C /* DrawingViewModelTests.swift */,
+				0978197B2400A11CB70218B2 /* Fixture.swift */,
 				4D3449B8A34925B881D62DAC /* fixtures.json */,
+				62D80908436ECC5F0BC0DBD0 /* ModelContractTests.swift */,
+				371651627E444FA63DAD04D3 /* RecognitionTests.swift */,
 			);
 			path = Tests;
 			sourceTree = "<group>";
@@ -87,9 +162,9 @@
 		FC6CB36179E89952FDC9C6A7 /* App */ = {
 			isa = PBXGroup;
 			children = (
-				F6287D1802689E6493325B7F /* ContentView.swift */,
 				C316B887614EB9E897E985E0 /* DoodleApp.swift */,
-				E433CF5D30E4F76BFAD4CF78 /* DoodleModel.swift */,
+				B15C57ED4FC81A6C1FBB19D7 /* Application */,
+				D8961D565AD8042C08CFD494 /* UI */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -191,9 +266,18 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				CE1902F690FA9DD83D442E2A /* DoodleClassifier.swift in Sources */,
-				FD4A1A5F6FE8466FA7BD04F1 /* DoodleRasterizer.swift in Sources */,
-				2B3C7CE80E514B3FD60A045E /* DoodleTests.swift in Sources */,
+				DFD566FA13FB1DBB7C873B73 /* DoodleClassifier.swift in Sources */,
+				56A8BB1271AE8D2839FBD8C5 /* DoodleClassifying.swift in Sources */,
+				F155CBBC4C452D431C2C7028 /* DoodleRasterizer.swift in Sources */,
+				90D287C9DEF3AB23805C91E5 /* Drawing.swift in Sources */,
+				D803E4DC0D42A34E371756C0 /* DrawingTests.swift in Sources */,
+				2A94CAA01040A223F1BAC4B1 /* DrawingViewModel.swift in Sources */,
+				8D3C886A713F7CAF3513FE8B /* DrawingViewModelTests.swift in Sources */,
+				18096818A0B3D557D96C563B /* Fixture.swift in Sources */,
+				460F3E42A5E603320EACAAA1 /* ModelContract.swift in Sources */,
+				610550AE44041F95D17FC7F1 /* ModelContractTests.swift in Sources */,
+				D8E297E684D2416FB7F31A93 /* Prediction.swift in Sources */,
+				9BE782906A190F2E04A5992E /* RecognitionTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -201,11 +285,17 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5EC88CD15915E42948ACECDA /* ContentView.swift in Sources */,
+				DB3722116FBCFD6C1BF48781 /* ContentView.swift in Sources */,
 				EDAB8BA3C600A8948EFEBB61 /* DoodleApp.swift in Sources */,
-				94EFD818B3A47A3D8D113ACB /* DoodleClassifier.swift in Sources */,
-				D07F69091F56FAA89E815625 /* DoodleModel.swift in Sources */,
-				385F5A2A8C802D527549A7CA /* DoodleRasterizer.swift in Sources */,
+				3DA9EDFD5C5EE7294E92C3A2 /* DoodleClassifier.swift in Sources */,
+				B69ABC71C790B222A9B01BD4 /* DoodleClassifying.swift in Sources */,
+				F7904FC9E4225F254C7D704A /* DoodleRasterizer.swift in Sources */,
+				46622A203BB29764A79028C3 /* Drawing.swift in Sources */,
+				3CAC5CD949215F03F2E16FF5 /* DrawingCanvas.swift in Sources */,
+				749E71BD78A04F8552EFC6E1 /* DrawingViewModel.swift in Sources */,
+				09A4B0DFB577F7DF3812F3D7 /* ModelContract.swift in Sources */,
+				1DF9A9986E8AE4B182EB8C0A /* Prediction.swift in Sources */,
+				ED295CCACCA1D97269224FC3 /* ResultRow.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

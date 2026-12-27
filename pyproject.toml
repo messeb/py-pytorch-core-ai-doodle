@@ -3,17 +3,20 @@ name = "doodle-coreai"
 version = "0.1.0"
 description = "Train a PyTorch doodle classifier and ship it to iOS as a Core AI model"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11,<3.14"
 dependencies = [
     "torch>=2.8,<2.14", # newest version coreai-torch 0.4.4 is validated with
     "numpy>=2",
     "coreai-torch==0.4.4",
+    "coreai-core==1.0.0",
 ]
 
 [project.scripts]
-doodle-data = "doodle.data:main"
-doodle-train = "doodle.train:main"
-doodle-export = "doodle.export:main"
+doodle-data = "doodle.cli:data"
+doodle-train = "doodle.cli:train"
+doodle-export = "doodle.cli:export"
 
 [dependency-groups]
 dev = ["pytest>=8", "ruff>=0.12"]

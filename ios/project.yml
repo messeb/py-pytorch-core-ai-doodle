@@ -33,12 +33,13 @@ targets:
         INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
         TARGETED_DEVICE_FAMILY: "1"
         "CODE_SIGN_IDENTITY[sdk=macosx*]": "-"
-  # Runs natively on the Mac, on the same DoodleKit sources as the app.
+  # Runs natively on the Mac, on the same sources as the app, without its UI.
   DoodleTests:
     type: bundle.unit-test
     platform: macOS
     sources:
       - DoodleKit
+      - App/Application
       - path: Tests
         excludes: ["*.json"]
       - path: Tests/fixtures.json
