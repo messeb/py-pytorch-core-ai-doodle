@@ -5,7 +5,7 @@ description = "Train a PyTorch doodle classifier and ship it to iOS as a Core AI
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.11,<3.14"
+requires-python = ">=3.12,<3.14"
 dependencies = [
     "torch>=2.8,<2.14", # newest version coreai-torch 0.4.4 is validated with
     "numpy>=2",
