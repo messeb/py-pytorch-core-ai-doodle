@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1280" viewBox="0 0 2560 1280" font-family="'DejaVu Sans', Verdana, sans-serif">
+  <!-- Canvas 2560x1280. All content stays inside x 130-2490, y 200-1090. -->
+  <rect width="2560" height="1280" fill="#161B22"/>
+  <rect width="30" height="1280" fill="#E2001A"/>
+
+  <g font-size="112" font-weight="700">
+    <text x="160" y="406" fill="#FFFFFF">Doodle</text>
+    <text x="160" y="540" fill="#E2001A">PyTorch to Core AI</text>
+  </g>
+  <g font-size="48">
+    <text x="160" y="690" fill="#C9D1D9">Train a doodle classifier in PyTorch</text>
+    <text x="160" y="752" fill="#C9D1D9">and run it on device in a SwiftUI app.</text>
+    <text x="160" y="836" fill="#9AA4B2">20 labels · 1.2 MB · 96% accuracy</text>
+  </g>
+  <text x="160" y="971" font-size="36" fill="#9AA4B2">github.com/messeb/py-pytorch-core-ai-doodle</text>
+
+  <!-- A cat from the Quick, Draw! test set, with prediction bars below. -->
+  <g transform="translate(1550 205)">
+    <rect x="65" y="5" width="710" height="680" rx="48" fill="#2A3038" stroke="#C9D1D9" stroke-width="5"/>
+    <g fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M335 254 L293 266 L258 311 L211 407 L192 463 L180 503 L176 571 L183 595 L241 632 L284 642 L375 644 L420 628 L486 546 L533 463 L554 398 L554 336 L507 289 L472 271 L422 261 L335 259 L295 280 L262 308"/>
+      <path d="M227 388 L208 45 L222 45 L251 71 L378 247"/>
+      <path d="M497 266 L512 217 L556 137 L603 73 L634 50 L636 78 L575 256 L566 346"/>
+      <path d="M338 477 L364 492 L385 480 L389 435 L371 435 L356 449 L356 461"/>
+      <path d="M345 499 L338 553 L302 588 L253 588 L239 574 L239 562"/>
+      <path d="M326 492 L340 510 L361 569 L392 602 L439 611 L460 597 L481 567"/>
+      <path d="M371 475 L399 468 L573 461"/>
+      <path d="M385 489 L436 487 L575 524"/>
+    </g>
+    <g fill="#2A3038">
+      <rect x="65" y="730" width="710" height="28" rx="14"/>
+      <rect x="65" y="785" width="710" height="28" rx="14"/>
+      <rect x="65" y="840" width="710" height="28" rx="14"/>
+    </g>
+    <rect x="65" y="730" width="632" height="28" rx="14" fill="#E2001A"/>
+    <rect x="65" y="785" width="60" height="28" rx="14" fill="#C9D1D9"/>
+    <rect x="65" y="840" width="32" height="28" rx="14" fill="#C9D1D9"/>
+  </g>
+</svg>

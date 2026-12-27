@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    # Running Core AI models needs macOS 27, and the iOS Simulator has no Core AI.
+    runs-on: xcode-27
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v10.4.2 # uv reads .python-version
+
+      - name: Install
+        run: uv sync --locked
+
+      - name: Lint
+        run: uv run ruff check && uv run ruff format --check
+
+      - name: Test Python
+        run: uv run pytest
+
+      - name: Test Swift
+        run: xcodebuild test -project ios/Doodle.xcodeproj -scheme DoodleTests -destination 'platform=macOS'
+
+      - name: Build iPhone app
+        run: >
+          xcodebuild build -project ios/Doodle.xcodeproj -scheme Doodle
+          -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO

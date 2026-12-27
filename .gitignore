@@ -7,3 +7,7 @@ artifacts/
 .DS_Store
 xcuserdata/
 DerivedData/
+dist/
+.env
+.idea/
+.vscode/
